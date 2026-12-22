@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#142338"/>
+  <g font-family="sans-serif" fill="#ffffff">
+    <text x="65" y="83" font-size="40" font-weight="bold">미국 소비자신뢰지수</text>
+    <text x="65" y="132" font-size="24" fill="#b9ccdf">1985 = 100 · 잠정 조사 · 지수 포인트</text>
+    <text x="65" y="229" font-size="30">11월</text>
+    <rect x="205" y="185" width="678.7" height="58" rx="8" fill="#61a9e8"/>
+    <text x="900" y="228" font-size="34" font-weight="bold">102.4</text>
+    <text x="65" y="332" font-size="30">12월</text>
+    <rect x="205" y="288" width="611.4" height="58" rx="8" fill="#50d4b5"/>
+    <text x="835" y="331" font-size="34" font-weight="bold">92.2</text>
+    <text x="205" y="395" font-size="21" fill="#b9ccdf">막대 길이는 0 기준 · 최대 눈금 120</text>
+    <rect x="65" y="435" width="1070" height="91" rx="14" fill="#233953"/>
+    <text x="93" y="490" font-size="30" fill="#50d4b5">전월 대비 10.2포인트 하락</text>
+    <text x="65" y="581" font-size="24">소비심리 설문이며 소비 지출 증가율은 아닙니다.</text>
+    <text x="65" y="630" font-size="19" fill="#b9ccdf">출처: The Conference Board · 2026.12.22 업데이트 · 조사 12.01~12.16</text>
+  </g>
+</svg>
