@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#142338"/>
+<g font-family="sans-serif" fill="#ffffff">
+<text x="65" y="85" font-size="40" font-weight="bold">미국 11월 소비 지출</text>
+<text x="65" y="132" font-size="24" fill="#b9ccdf">전월 대비 변화율 · 명목과 실질 비교</text>
+<text x="65" y="226" font-size="28">명목</text>
+<rect x="205" y="185" width="640" height="58" rx="8" fill="#61a9e8"/>
+<text x="870" y="229" font-size="34" font-weight="bold">+0.4%</text>
+<text x="65" y="326" font-size="28">실질</text>
+<rect x="205" y="285" width="480" height="58" rx="8" fill="#50d4b5"/>
+<text x="710" y="329" font-size="34" font-weight="bold">+0.3%</text>
+<text x="205" y="388" font-size="21" fill="#b9ccdf">막대 길이는 0 기준</text>
+<rect x="65" y="430" width="1070" height="94" rx="14" fill="#233953"/>
+<text x="93" y="487" font-size="28" fill="#50d4b5">PCE 가격지수 전월 +0.1% · 전년 동월 +3.8%</text>
+<text x="65" y="580" font-size="23">식품·에너지 제외 가격지수 전월 +0.2% · 전년 동월 +3.4%</text>
+<text x="65" y="634" font-size="19" fill="#b9ccdf">출처: 미국 경제분석국 BEA · 2026.12.23 발표 · 대상 2026년 11월</text>
+</g>
+</svg>
